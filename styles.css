@@ -1,4 +1,7 @@
-/* Professional profile photo */
+/* ========================================
+   PROFESSIONAL PROFILE PHOTO
+======================================== */
+
 .profile-photo {
     width: 40px;
     height: 40px;
@@ -9,4 +12,24 @@
     display: block;
     border: 2px solid #2563eb;
     box-shadow: 0 2px 8px rgba(37, 99, 235, 0.18);
+}
+
+/* ========================================
+   KEEP PHOTO ALIGNED WITH NAME
+======================================== */
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* ========================================
+   FOOTER PROFILE PHOTO
+======================================== */
+
+.footer .profile-photo {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
 }
