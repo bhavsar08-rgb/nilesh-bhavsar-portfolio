@@ -56,8 +56,8 @@
     min-width: 100%;
     object-fit: cover;
     object-position: center center;
-    transform: scale(1.15);
-    transform-origin: center 40%;
+    transform: scale(1.05);
+    transform-origin: center 35%;
     border: none;
     box-shadow: none;
     margin: 0;
