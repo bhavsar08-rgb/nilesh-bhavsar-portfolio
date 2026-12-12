@@ -26,7 +26,7 @@
     min-width: 200px;
     border-radius: 50%;
     object-fit: cover;
-    object-position: center 25%;
+    object-position: center 20%;
     display: block;
     border: 3px solid #2563eb;
     box-shadow: 0 5px 18px rgba(40,120,229,0.22);
