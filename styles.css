@@ -9,9 +9,9 @@
 }
 
 .brand-photo {
-    width: 44px;
-    height: 44px;
-    min-width: 44px;
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
     border-radius: 50%;
     object-fit: cover;
     object-position: center 25%;
@@ -21,9 +21,9 @@
 }
 
 .profile-photo {
-    width: 72px;
-    height: 72px;
-    min-width: 72px;
+    width: 80px;
+    height: 80px;
+    min-width: 80px;
     border-radius: 50%;
     object-fit: cover;
     object-position: center 25%;
